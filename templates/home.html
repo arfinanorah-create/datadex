@@ -1,0 +1,15 @@
+{{define "content"}}
+<h1>Bienvenue sur NEXORA</h1>
+<p>{{.Count}} jeux disponibles. Voici les 20 premiers :</p>
+
+<div class="grid">
+  {{range .Results}}
+  <article class="card">
+    {{if .BackgroundImage}}<img src="{{.BackgroundImage}}" alt="{{.Name}}">{{end}}
+    <h2>{{.Name}}</h2>
+    <p>Sortie : {{.Released}}</p>
+    <p>Note : {{.Rating}}/5</p>
+  </article>
+  {{end}}
+</div>
+{{end}}
