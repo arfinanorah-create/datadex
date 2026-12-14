@@ -27,7 +27,6 @@ body {
 a { color: var(--cyan); text-decoration: none; transition: 0.2s; }
 a:hover { color: var(--pink); }
 
-
 header {
   background: rgba(21, 21, 38, 0.85);
   backdrop-filter: blur(8px);
@@ -51,7 +50,6 @@ header .logo {
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  text-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
 }
 
 header nav a {
@@ -64,7 +62,6 @@ header nav a {
 }
 header nav a:hover { color: var(--cyan); text-shadow: 0 0 10px var(--cyan); }
 
-
 footer {
   margin-top: auto;
   background: var(--panel);
@@ -74,7 +71,6 @@ footer {
   color: var(--muted);
   font-size: 0.9rem;
 }
-
 
 main { padding: 2rem; flex: 1; }
 
@@ -86,7 +82,6 @@ h1 {
   color: #fff;
   text-shadow: 0 0 12px var(--violet), 0 0 30px rgba(139, 92, 246, 0.5);
 }
-
 
 .grid {
   display: grid;
@@ -116,18 +111,8 @@ h1 {
   display: block;
 }
 
-.card h2 {
-  font-size: 1.1rem;
-  margin: 1rem 1rem 0.5rem;
-  color: #fff;
-}
-
-.card p {
-  margin: 0.25rem 1rem;
-  color: var(--muted);
-  font-size: 0.9rem;
-}
-
+.card h2 { font-size: 1.1rem; margin: 1rem 1rem 0.5rem; color: #fff; }
+.card p { margin: 0.25rem 1rem; color: var(--muted); font-size: 0.9rem; }
 
 .btn {
   display: inline-block;
@@ -152,9 +137,7 @@ h1 {
   font-size: 0.8rem;
 }
 
-
 .error-box { text-align: center; padding: 3rem 1rem; }
-
 
 @media (max-width: 600px) {
   header { flex-direction: column; gap: 0.5rem; }

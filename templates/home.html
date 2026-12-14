@@ -8,7 +8,7 @@
     {{if .BackgroundImage}}<img src="{{.BackgroundImage}}" alt="{{.Name}}">{{end}}
     <h2>{{.Name}}</h2>
     <p>Sortie : {{.Released}}</p>
-    <p>Note : {{.Rating}}/5</p>
+    <p><span class="badge">★ {{.Rating}}</span></p>
   </article>
   {{end}}
 </div>

@@ -6,7 +6,6 @@ import (
 )
 
 func homeHandler(w http.ResponseWriter, r *http.Request) {
-
 	if r.URL.Path != "/" {
 		renderError(w, http.StatusNotFound, "Cette page n'existe pas.")
 		return
